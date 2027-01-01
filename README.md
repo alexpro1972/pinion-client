@@ -1,12 +1,10 @@
 # Pinion Client
 
-A hobby launcher and in-game client for Minecraft: Java Edition on Windows.
-
 > **Status:** in development, no public download yet. Sign-in is waiting for Mojang's review of the application ID.
 
 ![Home page of the launcher](home.png)
 
-## What it does
+## Features
 
 - Installs and starts Minecraft versions, with Fabric, Quilt, Forge or NeoForge if wanted
 - Keeps separate instances, each with its own mods, worlds and settings
@@ -25,10 +23,6 @@ A hobby launcher and in-game client for Minecraft: Java Edition on Windows.
 - There is no offline or cracked mode, and the ownership check cannot be turned off.
 - Saved sign-ins are encrypted by Windows and stay on the player's computer.
 - Game files are downloaded from Mojang's official servers.
-
-## Contact
-
-Please open an issue in this repository.
 
 ---
 
